@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nene-life | プライバシーポリシー / Privacy policy</title>
+  <style>
+  * {box-sizing:border-box}
+  body {margin:0;background:#fcfbf7;color:#193934;font:1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}
+  header,main,footer {width:min(90%,740px);margin:auto}
+  header,footer {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:22px 0}
+  header {border-bottom:1px solid #ccd9d1}
+  a {color:#146252;text-underline-offset:4px}
+  a:hover {color:#903d28}
+  .brand {display:flex;align-items:center;gap:10px;font-size:1.3rem;font-weight:750;letter-spacing:-.04em;color:inherit;text-decoration:none}
+  nav,footer {font-size:.92rem}
+  nav a+a {margin-left:16px}
+  main {padding:clamp(32px,7vw,72px) 0}
+  h1 {font-size:clamp(1.7rem,5vw,2.7rem);line-height:1.35;margin:0 0 24px;letter-spacing:-.035em}
+  h1 span {display:block;color:#496860;font-size:.54em;margin-top:12px;letter-spacing:0}
+  article {scroll-margin:15px}
+  article+article {margin-top:48px;border-top:1px solid #ccd9d1;padding-top:34px}
+  h2 {font-size:1.12rem;line-height:1.45;margin:28px 0 6px}
+  p {margin:0 0 14px}
+  .lead {font-size:1.1rem}
+  aside {background:#e8f1ea;border-radius:14px;padding:18px 22px;margin:22px 0}
+  aside h2 {margin-top:0}
+  aside p:last-child {margin:0}
+  code {font-size:.96em}
+  footer {border-top:1px solid #ccd9d1;color:#496860}
+  </style>
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="index.html"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36">
+      <rect width="36" height="36" rx="10" fill="#165949"/>
+      <circle cx="24" cy="11" r="4" fill="#ffce84"/>
+      <path d="M4 23 Q11 10 18 21 T32 19 V26 Q32 32 26 32 H10 Q4 32 4 26Z" fill="#91c8ae"/>
+      <path d="M6 28 Q13 30 21 23 T32 23" stroke="#fff9ea" fill="none" stroke-width="2"/>
+    </svg> nene-life</a>
+  <nav aria-label="言語 / Language"><a href="#ja">日本語</a><a href="#en" lang="en">English</a></nav>
+</header>
+<main>
+  <h1>プライバシーポリシー<span lang="en">Privacy policy</span></h1>
+  <article id="ja" lang="ja" aria-label="日本語">
+    <p class="lead">この方針は nene-life の Google ユーザーデータの取り扱いと、この案内サイトに適用されます。</p>
+    <aside>
+      <h2>現在の状況</h2>
+      <p>Google Drive 連携は未実装です。現在、nene-life は Google Drive API を通じてユーザーデータを取得していません。以下は連携開始後の予定です。</p>
+    </aside>
+    <h2>取得するデータと権限</h2>
+    <p>利用者が Google の認可画面で許可した場合に限り、Google Drive API の <code>drive.file</code> 権限を使用する予定です。この権限はアプリで作成したファイルや利用者がアプリに開いたファイルに適用されます。nene-life ではアプリが作成した画像ファイルと、管理に必要なファイル名・ファイル ID などの情報に対象を限定する計画です。</p>
+    <h2>利用目的</h2>
+    <p>ご自身の Drive に画像を保存し、その画像を識別・管理するために利用します。Google ユーザーデータを広告、販売、AI モデルの学習に利用しません。</p>
+    <h2>保存と保護</h2>
+    <p>画像は利用者の Google Drive に保存し、利用者が削除するまで残る想定です。Google API との通信には HTTPS を使用する予定です。認証情報や管理用データの保存方法と保持期間は未確定です。連携を開始する前に詳細を確定し、この方針を更新します。</p>
+    <h2>共有</h2>
+    <p>ファイル操作のために Google とデータを送受信します。Drive から取得したデータを画像生成サービスなど Google 以外の第三者に提供する予定はありません。Drive 上の共有設定は利用者が管理します。</p>
+    <h2>削除とアクセス権の取り消し</h2>
+    <p>保存した画像は Google Drive で削除し、完全に削除するにはゴミ箱からも削除してください。<a href="https://myaccount.google.com/connections">Google アカウントの接続管理</a>から連携を解除できます。解除後も保存済みの画像は残ります。</p>
+    <h2>この案内サイト</h2>
+    <p>このサイトには広告、アクセス解析、Cookie を設定する機能はありません。配信元の GitHub Pages はセキュリティのために IP アドレスを記録する場合があります。詳しくは<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub のプライバシー声明</a>をご覧ください。</p>
+    <h2>お問い合わせ</h2>
+    <p>連携開始後のご質問や削除のご相談には、Google の認可画面に表示されるアプリのサポート用メールアドレスをご利用ください。</p>
+    <a href="index.html">ホームに戻る →</a>
+  </article>
+  <article id="en" lang="en" aria-label="English">
+    <p class="lead">This policy covers how nene-life handles Google user data and how this information site works.</p>
+    <aside>
+      <h2>Current status</h2>
+      <p>Google Drive integration is not yet implemented. nene-life currently collects no user data through the Google Drive API. The following describes our plans for the integration.</p>
+    </aside>
+    <h2>Data access and permissions</h2>
+    <p>We plan to request the Google Drive API’s <code>drive.file</code> scope only with your consent through Google’s authorization screen. This scope covers files created by the app or opened with it by the user. We plan to limit nene-life to images it creates and the metadata needed to manage them, such as file names and IDs.</p>
+    <h2>Use</h2>
+    <p>We will use this data to save, identify and manage images in your Drive. We will never sell Google user data or use it for advertising or training AI models.</p>
+    <h2>Storage and protection</h2>
+    <p>Images are expected to remain in your Google Drive until you delete them. We plan to use HTTPS for Google API communications. Storage methods and retention periods for credentials and management data are still under consideration. We will finalize these details and update this policy before enabling the integration.</p>
+    <h2>Sharing</h2>
+    <p>We will exchange data with Google to perform file operations. We do not plan to send data retrieved from Drive to other third parties, including image generation services. You control sharing settings in Drive.</p>
+    <h2>Deletion and revocation</h2>
+    <p>You can delete images in Google Drive and remove them from Trash to delete them permanently. You can revoke access through <a href="https://myaccount.google.com/connections">your Google Account connections</a>. Revoking access leaves previously saved images in Drive.</p>
+    <h2>This information site</h2>
+    <p>This site has no ads or analytics and sets no cookies. Our host, GitHub Pages, may log IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+    <h2>Contact</h2>
+    <p>Once the integration is available, please send questions or deletion requests to the app support email shown on Google’s consent screen.</p>
+    <a href="index.html">Back to home →</a>
+  </article>
+</main>
+<footer><span>nene-life</span><a href="#top">ページ上部へ / Back to top ↑</a></footer>
+</body>
+</html>
